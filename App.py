@@ -7,16 +7,7 @@ from kivy.uix.image import Image
 
 import requests
 
-
-
-city = "Perm,RU"
-api_key = "a913ebdf037f1d8554df51c7970f6685"
-
-
-
-
-
-
+from config import city, api_key
 
 class AppScr(Screen):
 
